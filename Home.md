@@ -8,7 +8,6 @@
 - Velocity 3.0.0+
 - Bungeecord 1.18.2+
 - LuckPerms
-- A open port to communicate with our API
 - _Optional:_ MySQL / MariaDB for data storage.
 - _Optional:_ PlaceholderAPI for placeholders.
 
