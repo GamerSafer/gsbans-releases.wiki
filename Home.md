@@ -22,6 +22,7 @@
 | /gsbreload                                                                                    | Reload the configuration files                              |
 | /kick                                                                                         | Kick a player from the server                               |
 | /mute                                                                                         | Mute a player                                               |
+| /punishmentlist (/punlist)                                                                    | View recent reports and punishments on the server                                               |
 | /tempban (/bantemp)                                                                           | Ban a player for a limited amount of time                   |
 | /tempbanip (/iptempban)                                                                       | Ban a player for a limited amount of time based on their IP |
 | /tempmute (mutetemp)                                                                          | Mute a player for a limited amount of time                  |
