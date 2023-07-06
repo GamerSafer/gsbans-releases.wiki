@@ -1,14 +1,5 @@
 ## Dependencies
 
-- Java 16 or newer
-- Paper 1.19.2+
-- Velocity 3.0.0+
-- Bungeecord 1.18.2+
-- LuckPerms
-- A open port to communicate with our API
-- _Optional:_ MySQL / MariaDB for data storage.
-- _Optional:_ PlaceholderAPI for placeholders.
-
 > **API Keys**: Once you purchase the [GSBans plugin on MC-Market](https://www.mc-market.org/resources/22802/), you will receive a DM from username “stifflered” with instructions on how to activate your API key. Once you complete those steps, you’ll have everything you need to get started with the plugin.
 
 ### 1. Install the GSBans Plugin
