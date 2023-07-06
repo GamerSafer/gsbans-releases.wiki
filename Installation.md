@@ -1,8 +1,3 @@
-## Need help?
-* **[Join our Support Discord](https://discord.gg/rwybDrg)**
-* **[Contact Us](mailto:support@gamersafer.com)**
-* **[Submit an Issue/Bug Report](https://github.com/GamerSafer/gs-bans-releases/issues)**
-
 ## Dependencies
 
 - Java 16 or newer
