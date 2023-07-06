@@ -47,10 +47,10 @@ The other two lines, "user:" and "password:" are where you will type your MySQL 
 Install the plugin on each backend server and on the proxy.
 
 Locate and open the **config.yml** file in the GSBans folder on the backend server(s).
-Look for the following option and set it to true:
+Look for the following option and set it to false:
 
 ```yaml
-single-server: false
+single-server: true
 ```
 
 ### 5. Restart Server and Use the GSBans Plugin!
