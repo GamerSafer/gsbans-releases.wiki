@@ -18,7 +18,6 @@
 | /ban                                                                                          | Ban a player                                                |
 | /banip (/ipban)                                                                               | Ban a player based on their IP                              |
 | /checkalts (/altcheck)                                                                        | Display the ALTs of a player                                |
-| /gsbimport                                                                                    | Import punishments from another plugin (e.g.LiteBans)       |
 | /gsbreload                                                                                    | Reload the configuration files                              |
 | /kick                                                                                         | Kick a player from the server                               |
 | /mute                                                                                         | Mute a player                                               |
