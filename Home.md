@@ -50,3 +50,4 @@
 | gsbans.unbanip             | Access to /unbanip                                                                                                                                                                        |
 | gsbans.unmute              | Access to /unmute                                                                                                                                                                         |
 | gsbans.warn                | Access to /warn                                                                                                                                                                           |
+| gsbans.ban.exempt          | Cannot be banned. Sees alerts when a player who is exempt from being banned logs in
