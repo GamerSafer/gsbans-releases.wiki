@@ -81,4 +81,3 @@ Now, using your preferred permission plugin, you must grant the `gsbans.ban.requ
 You are now done! With all of these settings in place, you can save LuckPerms and restart the proxy.
 
 ---
-\
