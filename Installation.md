@@ -4,7 +4,7 @@
 
 **1. Install GSBans**
 
-![Screen-Shot-2021-09-01-at-2 45 37-AM-2106x816x0x0x2106x816x1637208012](https://user-images.githubusercontent.com/73274299/194615088-c1d764c0-6992-4847-9bf5-96095032172a.png)
+<img width="868" alt="Screenshot 2024-09-21 at 10 30 47 PM" src="https://github.com/user-attachments/assets/ac564b08-935b-4902-acb2-a8758c88ee9c">
 
 After receiving your API Key from us within 24 hours of signup, you can download the GSBans plugin from our **[Releases page](https://github.com/GamerSafer/gsbans-releases/releases)** and install it like any other Spigot or Paper plugin. Start the server once to generate the required files that will be found in the GSBans folder in your plugins directory.
 
@@ -12,7 +12,8 @@ After receiving your API Key from us within 24 hours of signup, you can download
 
 **2. Input your API Key**
 
-<img width="457" alt="Screenshot 2023-10-28 at 5 10 54 PM" src="https://github.com/GamerSafer/gsbans-releases/assets/73274299/189219d1-7a99-40f6-a18b-6726a2d49253">
+![](https://github.com/user-attachments/assets/c73683ff-d242-4d6a-8306-37e394877736)
+
 
 *An example of the keyinput.txt file where you'll paste your API Key*
 
@@ -24,13 +25,9 @@ Copy and paste the API Key you received in the email that we sent to you after y
 
 > ℹ️ **Note:** After you restart the server, this file will be reset as if you hadn't added your key yet. That's normal. The key has been encoded and stored elsewhere as an extra layer of protection. If you are ever in need of resetting your API Key, please **[contact us](https://gamersafer.com/contact)** and we'll be happy to send you a new one.
 
-**3. Grant the Required Permissions**
+**3. Restart Server**
 
-Now, using your preferred permission plugin, you must grant the `gsbans.ban.required` permission to all players/groups that should be able to issue bans via GSBans.
-
-**4. Restart Server**
-
-You're now done! With all of these settings in place, you can save your permissions and restart the server.
+You're now done! With all of these settings in place, restart the server.
 
 ---
 
@@ -40,13 +37,12 @@ You're now done! With all of these settings in place, you can save your permissi
 
 [Installation - Single Server](https://github.com/GamerSafer/gsbans-releases/wiki/Installation#installation---single-standalone-server)
 
-**1. Install GSBans and LuckPerms Plugins ON THE PROXY**
+**1. Install GSBans ON THE PROXY**
 
-![Screen-Shot-2021-09-01-at-2 45 37-AM-2106x816x0x0x2106x816x1637208012](https://user-images.githubusercontent.com/73274299/194616530-a12e90f7-d997-45ec-9d6d-871e48f60600.png)
+<img width="868" alt="Screenshot 2024-09-21 at 10 30 47 PM" src="https://github.com/user-attachments/assets/ac564b08-935b-4902-acb2-a8758c88ee9c">
+
 
 After receiving your API Key from us within 24 hours of signup, you can download the GSBans plugin from our **[Releases page](https://github.com/GamerSafer/gsbans-releases/releases)** and install it like any other Velocity or Waterfall plugin. Start the proxy once to generate the required files in the GSBans folder in your plugins directory.
-
-You can also install the LuckPerms plugin at this time if you have not already done so. **[Click here for a tutorial.](https://luckperms.net/wiki/Installation)**
 
 > ℹ️ **Note:** You may see several errors or notices in your proxy's console when you first install the plugin, but this tutorial will clear those up. With the files now generated in your plugins directory, you can stop the proxy again and move to the next steps.
 
@@ -58,7 +54,7 @@ With GSBans set up on the network, you will also need to install the plugin on e
 
 **3. Back on the Proxy - Input your API Key**
 
-<img width="457" alt="Screenshot 2023-10-28 at 5 10 54 PM" src="https://github.com/GamerSafer/gsbans-releases/assets/73274299/189219d1-7a99-40f6-a18b-6726a2d49253">
+![](https://github.com/user-attachments/assets/c73683ff-d242-4d6a-8306-37e394877736)
 
 *An example of the keyinput.txt file where you'll paste your API Key*
 
@@ -70,14 +66,8 @@ Copy and paste the API Key you received in the email that we sent to you after y
 
 > ℹ️ **Note:** After you restart the proxy, this file will be reset as if you hadn't added your key yet. That's normal. The key has been encoded and stored elsewhere as an extra layer of protection. If you are ever in need of resetting your API Key, please **[contact us](https://gamersafer.com/contact)** and we'll be happy to send you a new one.
 
-**4. Grant the Required Permissions**
+**4. Restart Network**
 
-Now, using your preferred permission plugin, you must grant the `gsbans.ban.required` permission to all players/groups that should be able to issue bans via GSBans.
-
-> 📢 **Note:** You will want to make sure that this permission is synchronized between the proxy and servers for each player.
-
-**5. Restart Network**
-
-You are now done! With all of these settings in place, you can save LuckPerms and restart the proxy.
+You are now done! With all of these settings in place, you can restart the proxy.
 
 ---
