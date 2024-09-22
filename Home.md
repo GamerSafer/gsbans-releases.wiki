@@ -3,49 +3,110 @@
 * **[Contact Us](mailto:support@gamersafer.com)**
 * **[Submit an Issue/Bug Report](https://github.com/GamerSafer/gs-bans-releases/issues)**
 
-- Java 16 or newer
-- Paper 1.19.2+
-- Velocity 3.0.0+
-- Bungeecord 1.18.2+
-- LuckPerms
-- _Optional:_ MySQL / MariaDB for data storage.
+- Java 17 or newer
+- A permission plugin of some kind (LuckPerms, UltraPermissions, etc...)
+- One of the following:
+  - Paper 1.19.4+
+  - Velocity 1.19.4+
+  - Bungeecord 1.19.4+
+- _Optional:_ MySQL / MariaDB
 - _Optional:_ PlaceholderAPI for placeholders.
 
 ## Commands
 
-| Command                                                                                       | Description                                                 |
-|-----------------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| /ban                                                                                          | Ban a player                                                |
-| /banip (/ipban)                                                                               | Ban a player based on their IP                              |
-| /checkalts (/altcheck)                                                                        | Display the ALTs of a player                                |
-| /gsbreload                                                                                    | Reload the configuration files                              |
-| /kick                                                                                         | Kick a player from the server                               |
-| /mute                                                                                         | Mute a player                                               |
-| /punishmentlist (/punlist)                                                                    | View recent reports and punishments on the server                                               |
-| /tempban (/bantemp)                                                                           | Ban a player for a limited amount of time                   |
-| /tempbanip (/iptempban)                                                                       | Ban a player for a limited amount of time based on their IP |
-| /tempmute (mutetemp)                                                                          | Mute a player for a limited amount of time                  |
-| /unban                                                                                        | Unban a player                                              |
-| /unbanip (/ipunban)                                                                           | Unban a player including IP based bans                      |
-| /unmute                                                                                       | Unmute a player                                             |
-| /warn (/warning)                                                                              | Warn a player                                               |
+| Command                    | Description                                 |
+|----------------------------|---------------------------------------------|
+| /ban                       | Ban a player                                |
+| /alts (/altcheck)          | Display the alts of a player                |
+| /gsbreload                 | Reload the configuration files              |
+| /kick                      | Kick a player from the server               |
+| /mute                      | Mute a player                               |
+| /punishmentlist (/punlist) | View punishments on the server for a player |
+| /unban                     | Unban a player                              |
+| /unwarn                    | Removes a player's latest warning           |
+| /unmute                    | Unmute a player                             |
+| /warn (/warning)           | Warn a player                               |
+
+
+### Punishment Commands
+Punishment commands offer extreme customization in order to be able to specifically make punishments.
+The following contract applies to `kick`, `warn`, `mute`, and `ban`.
+
+#### Standard Syntax
+This syntax can be used for most punishment actions where you’re simply wanting to punish a player.
+
+The structure generally follows this format:
+`/<command> <player_name> <category> <expiry> <reason>`
+
+Examples:
+- `/mute Owen05 other 1d Being Rude!`
+- `/kick xXNick other Stop doing that!`
+- `/ban Eric_01 other permanent Goodbye forever!`
+
+Parameters:
+
+| Parameter                        | Description                                                               |
+|----------------------------------|---------------------------------------------------------------------------|
+| `command`                        | This is the action you’re taking, so: `ban`/`kick`/`warn`/`mute`.         |
+| `player_name`                   | The name of the player you’re applying the punishment to                  |
+| `category`                       | The category for the punishment. See more info at Configuring Categories. |
+| `expiry` (not present in `kick`) | The time duration for the punishment (e.g., 1d, 7h, permanent)            |
+| `reason`                         | A custom reason for the punishment, visible to the player.                |
+
+
+#### Advanced Syntax (IP Punishments, etc)
+This syntax allows more exact punishments that may not necessarily be tied to a player.
+Here are some use cases:
+- banning an ip from letting players join from
+- banning a player's ip (preventing both the player and the ip from joining)
+- banning a player from their gsauth id
+
+The structure generally follows this format:
+`/<command> <key_identifier> <identifier> <category> <expiry> <reason>`
+
+Examples:
+- `/mute player Joseph other 1d Being Rude!`
+- `/ban ip_only 0x1minecart 1y other Bot raid!`
+  - Note: This will ban everyone on the ip, but the `0x1minecart` account will be able to join on another ip. This is useful if the account is compromised.
+- `/ban ip James2200 other permanent Goodbye forever!`
+  - Note: This will ban everyone on the ip `AND` the `James2200` account.
+
+Parameters:
+
+| Parameter                        | Description                                                               |
+|----------------------------------|---------------------------------------------------------------------------|
+| `command`                        | This is the action you’re taking, so: `ban`/`kick`/`warn`/`mute`.         |
+| `key_identifier`                 | The identifier key, see [identifier keys](#Identifiers)                   |
+| `identifier`                     | The valid identifier value, see [identifier values](#Identifiers)         |
+| `category`                       | The category for the punishment. See more info at Configuring Categories. |
+| `expiry` (not present in `kick`) | The time duration for the punishment (e.g., 1d, 7h, permanent)            |
+| `reason`                         | A custom reason for the punishment, visible to the player.                |
+
+
+
+##### Identifiers
+
+| **Key**   | **Values**               | **Requires**                               | **Description**                                                                                                                                                                                |
+|-----------|--------------------------|--------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `gs_id`   | Player Name, GSAuth ID   | GSAuth Plugin                              | Identifies a player using their GamerSafer authentication ID (GSAuth ID).                                                                                                                      |
+| `ip_only` | IP Address, Player Name  | IP Punishments Enabled (see Configuration) | Identifies players based on a specific IP address (or the specified player's current IP). If the player changes their IP, the identifier no longer applies. See `ip` for alternative behavior. |
+| `ip`      | Player Name              | IP Punishments Enabled (see Configuration) | Identifies a specific player along with their current IP address. Even if the player changes IPs, they remain targeted by this identifier.                                                     |
+| `player`  | Player Name, Player UUID | N/A                                        | Identifies a player by their in-game name, which is automatically resolved to a UUID.                                                                                                          |
+
 
 ## Permissions
 
-| Permission                 | Description                                                                                                                                                                                 |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| gsbans.ban.permanent       | Access to /ban                                                                                                                                                                            |
-| gsbans.ban.temporary       | Access to /tempban                                                                                                                                                                        |
-| gsbans.banip.permanent     | Access to /banip                                                                                                                                                                          |
-| gsbans.banip.temporary     | Access to /tempbanip                                                                                                                                                                      |
-| gsbans.check               | Access to /checkalts                                                                                                                                                                       |                                                                                                                                                   |
-| gsbans.kick                | Access to /kick                                                                                                                                                                                                                                                                                                                           |                                                                                                                                              |
-| gsbans.mute.permanent      | Access to /mute                                                                                                                                                                           |
-| gsbans.mute.temporary      | Access to /tempmute                                                                                                                                                                       |
-| gsbans.reload              | Access to /gsbreload                                                                                                                                                                      |
-| gsbans.report.history      | Access to /punishmentlist                                                                                                                                                                  |
-| gsbans.unban               | Access to /unban                                                                                                                                                                          |
-| gsbans.unbanip             | Access to /unbanip                                                                                                                                                                        |
-| gsbans.unmute              | Access to /unmute                                                                                                                                                                         |
-| gsbans.warn                | Access to /warn                                                                                                                                                                           |
-| gsbans.ban.exempt          | Cannot be banned. Sees alerts when a player who is exempt from being banned logs in
+| Permission                  | Description                                                                         |
+|-----------------------------|-------------------------------------------------------------------------------------|
+| gsbans.ban                  | Access to /ban                                                                      |
+| gsbans.kick                 | Access to /kick                                                                     |
+| gsbans.warn                 | Access to /warn                                                                     |
+| gsbans.mute                 | Access to /mute                                                                     |
+| gsbans.unban                | Access to /unban                                                                    |                                                                                                                                                   
+| gsbans.unwarn               | Access to /unwarn                                                                   |                                                                                                                                              
+| gsbans.unmute               | Access to /unmute                                                                   |
+| gsbans.unban                | Access to /unban                                                                    |
+| gsbans.reload               | Access to /gsbreload                                                                |
+| gsbans.punish               | Access to /punish                                                                   |
+| gsbans.punishmentlist       | Access to /punishmentlist                                                           |
+| gsbans.announce_punishments | Will receive punishment announcements                                               |
