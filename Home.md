@@ -5,9 +5,9 @@
 
 - Java 17 or newer
 - One of the following:
-  - Paper 1.19.4+
-  - Velocity 1.19.4+
-  - Bungeecord 1.19.4+
+    - Paper 1.19.4+
+    - Velocity 1.19.4+
+    - Bungeecord 1.19.4+
 - _Optional:_ MySQL / MariaDB
 - _Optional:_ PlaceholderAPI for placeholders.
 
@@ -66,9 +66,9 @@ The structure generally follows this format:
 Examples:
 - `/mute player Joseph other 1d Being Rude!`
 - `/ban ip_only 0x1minecart 1y other Bot raid!`
-  - Note: This will ban everyone on the ip, but the `0x1minecart` account will be able to join on another ip. This is useful if the account is compromised.
+    - Note: This will ban everyone on the ip, but the `0x1minecart` account will be able to join on another ip. This is useful if the account is compromised.
 - `/ban ip James2200 other permanent Goodbye forever!`
-  - Note: This will ban everyone on the ip `AND` the `James2200` account.
+    - Note: This will ban everyone on the ip `AND` the `James2200` account.
 
 Parameters:
 
@@ -81,8 +81,6 @@ Parameters:
 | `expiry` (not present in `kick`) | The time duration for the punishment (e.g., 1d, 7h, permanent)            |
 | `reason`                         | A custom reason for the punishment, visible to the player.                |
 
-
-
 ##### Identifiers
 
 | **Key**   | **Values**               | **Requires**                               | **Description**                                                                                                                                                                                |
@@ -93,6 +91,15 @@ Parameters:
 | `player`  | Player Name, Player UUID | N/A                                        | Identifies a player by their in-game name, which is automatically resolved to a UUID.                                                                                                          |
 
 
+### /punish Command
+The /punish command allows you to punish players using a system inspired by Minehut’s Punishment system. Punishments are categorized and scale based on the number of infractions committed within a specified timeframe. Each category follows a predefined path for scaling punishments.
+
+You can customize these categories and their scaling properties under Configuring Categories.
+
+Key Features:
+- Punishments are issued based on prespecified categories.
+- Each category scales depending on the number of punishments given within a set period.
+
 ## Permissions
 
 | Permission                  | Description                                                                         |
@@ -101,8 +108,7 @@ Parameters:
 | gsbans.kick                 | Access to /kick                                                                     |
 | gsbans.warn                 | Access to /warn                                                                     |
 | gsbans.mute                 | Access to /mute                                                                     |
-| gsbans.unban                | Access to /unban                                                                    |                                                                                                                                                   
-| gsbans.unwarn               | Access to /unwarn                                                                   |                                                                                                                                              
+| gsbans.unban                | Access to /unban                                                                    |                                                                                                                                                    
 | gsbans.unmute               | Access to /unmute                                                                   |
 | gsbans.unban                | Access to /unban                                                                    |
 | gsbans.reload               | Access to /gsbreload                                                                |
