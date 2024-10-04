@@ -102,16 +102,17 @@ Key Features:
 
 ## Permissions
 
-| Permission                  | Description                                                                         |
-|-----------------------------|-------------------------------------------------------------------------------------|
-| gsbans.ban                  | Access to /ban                                                                      |
-| gsbans.kick                 | Access to /kick                                                                     |
-| gsbans.warn                 | Access to /warn                                                                     |
-| gsbans.mute                 | Access to /mute                                                                     |
-| gsbans.unban                | Access to /unban                                                                    |                                                                                                                                                    
-| gsbans.unmute               | Access to /unmute                                                                   |
-| gsbans.unban                | Access to /unban                                                                    |
-| gsbans.reload               | Access to /gsbreload                                                                |
-| gsbans.punish               | Access to /punish                                                                   |
-| gsbans.punishmentlist       | Access to /punishmentlist                                                           |
-| gsbans.announce_punishments | Will receive punishment announcements                                               |
+| Permission                        | Description                           |
+|-----------------------------------|---------------------------------------|
+| gsbans.ban                        | Access to /ban                        |
+| gsbans.kick                       | Access to /kick                       |
+| gsbans.warn                       | Access to /warn                       |
+| gsbans.mute                       | Access to /mute                       |
+| gsbans.unban                      | Access to /unban                      |                                                                                                                                                    
+| gsbans.unmute                     | Access to /unmute                     |
+| gsbans.unban                      | Access to /unban                      |
+| gsbans.reload                     | Access to /gsbreload                  |
+| gsbans.punish                     | Access to /punish                     |
+| gsbans.punishmentlist             | Access to /punishmentlist             |
+| gsbans.announce_punishments       | Will receive punishment announcements |
+| gsbans.punishments.identifiers.ip | Can apply ip based punishments        |
