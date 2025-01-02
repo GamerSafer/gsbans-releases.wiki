@@ -25,7 +25,7 @@
 | /unwarn                    | Removes a player's latest warning           |
 | /unmute                    | Unmute a player                             |
 | /warn (/warning)           | Warn a player                               |
-
+| /punish                    | Opens the punishment GUI                    |
 
 ### Punishment Commands
 Punishment commands offer extreme customization in order to be able to specifically make punishments.
