@@ -20,7 +20,7 @@
 | /gsbreload                 | Reload the configuration files              |
 | /kick                      | Kick a player from the server               |
 | /mute                      | Mute a player                               |
-| /punishmentlist (/punlist) | View punishments on the server for a player |
+| /history                   | View punishments on the server for a player |
 | /unban                     | Unban a player                              |
 | /unwarn                    | Removes a player's latest warning           |
 | /unmute                    | Unmute a player                             |
