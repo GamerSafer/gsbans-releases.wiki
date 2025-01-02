@@ -113,6 +113,6 @@ Key Features:
 | gsbans.unban                      | Access to /unban                      |
 | gsbans.reload                     | Access to /gsbreload                  |
 | gsbans.punish                     | Access to /punish                     |
-| gsbans.punishmentlist             | Access to /punishmentlist             |
+| gsbans.history                    | Access to /history             |
 | gsbans.announce_punishments       | Will receive punishment announcements |
 | gsbans.punishments.identifiers.ip | Can apply ip based punishments        |
